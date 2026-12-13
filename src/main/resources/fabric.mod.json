@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "jumpresetpredict",
+  "version": "${version}",
+  "name": "JumpReset Predict",
+  "description": "Клиентский HUD: прогнозирует оптимальный момент для Jump Reset в PvP. Только подсказка, ничего не нажимает за игрока.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.jumpresetpredict.JrClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
